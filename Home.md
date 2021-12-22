@@ -2,7 +2,7 @@
 ## 🧭 Navigeer door deze wiki heen
 
 * 💌 Debriefing
-* 👀 Analyse
+* 👀 [Analyse](https://github.com/Yasser-Slaymen/saml-zelftestapp-campaign-website-flow/wiki/Analyse)
 * 🎨 Ontwerp
 * 🔨 Bouwen
 * ✨ Testen
