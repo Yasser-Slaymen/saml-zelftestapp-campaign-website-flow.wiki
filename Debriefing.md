@@ -24,3 +24,19 @@ De Zelftest campagne website moet toegankelijk zijn voor iedereen. Veel ouderen 
 
 ## **Doelstelling**
 Er moeten een aantal nieuwe details pagina’s worden gemaakt: contact, hoe werkt het en een
+
+## **Randvoorwaarden**
+* - Website moet responsive zijn.
+* - Website moet voldoen aan de huisstijl van de opdrachtgever.
+Een menu met:
+* * - Een landingspagina (homepagina).
+* * - Een aparte detailpagina (hier kunnen de functies in).
+* * - Een aparte privacy pagina.
+* * - Een aparte over ons pagina mag wel, maar het hoeft niet.
+* * - Een aparte contact pagina
+
+## **Oplevering**
+
+Op 23 december 2021, leveren wij een responsive website met een goede flow, diegebaseerd is op de huisstijl, op voor de opdrachtgever.
+
+
