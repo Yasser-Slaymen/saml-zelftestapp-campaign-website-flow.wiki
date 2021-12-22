@@ -1,1 +1,3 @@
-* #  Welkom bij de TestAssistent wiki!
+#  Welkom bij de TestAssistent wiki!
+## 🧭 Navigeer door deze wiki heen
+* 💌 Debriefing
